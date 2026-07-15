@@ -88,11 +88,10 @@ O script de verificação pode funcionar em outras versões do Ubuntu, mas o scr
 ## Clonando o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO.git
-cd NOME_DO_REPOSITORIO
+git clone scripit-dia-a-dia.git
+cd scripit-dia-a-dia
 ```
 
-Substitua `URL_DO_REPOSITORIO.git` e `NOME_DO_REPOSITORIO` pelos dados reais do projeto.
 
 ## Verificando o ambiente atual
 
@@ -315,7 +314,7 @@ git config --global --list
 ```text
 .
 ├── README.md
-├── script.sh
+├── verifica-ambiente.sh
 └── instalar-ambiente.sh
 ```
 
@@ -331,6 +330,3 @@ git config --global --list
 7. Comparar o ambiente antes e depois
 ```
 
-## Licença
-
-Defina uma licença antes de distribuir ou reutilizar publicamente este projeto. Para um repositório aberto e simples, uma opção comum é a licença MIT.
